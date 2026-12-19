@@ -1,13 +1,13 @@
 <h1 align="center">CamoInC Accepted to AAAI 2027! 🎉🎉🎉</h1>
 
-<p align="center">
-  <strong>Visual Examples Reveal What to Match and What to Suppress.</strong>
-</p>
+<h3 align="center">
+  Visual Examples Reveal What to Match and What to Suppress.
+</h3>
 
-<p align="center">
-  <strong>CamoInC: Reference-Conditioned Training-Free Visual In-Context<br>
-  Camouflaged Object Detection via Foreground-Environment Contrast</strong>
-</p>
+<h2 align="center">
+  CamoInC: Reference-Conditioned Training-Free Visual In-Context<br>
+  Camouflaged Object Detection via Foreground-Environment Contrast
+</h2>
 
 <p align="center">
   Ye Wang<sup>*</sup>, Bohan Guo<sup>*</sup>, Haoyu Liu, Hiu Ching Hung,<br>
