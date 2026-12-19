@@ -1,8 +1,10 @@
 # CamoInC
 
-**Official Implementation | AAAI 2027**
+🎉 **Accepted at AAAI 2027!**
 
 **CamoInC: Reference-Conditioned Training-Free Visual In-Context Camouflaged Object Detection via Foreground-Environment Contrast**
+
+Official implementation of our AAAI 2027 paper.
 
 ## Introduction
 
