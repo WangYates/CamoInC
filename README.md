@@ -54,7 +54,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/motivation.png">
-    <img src="assets/figures/motivation.png" width="760" alt="Motivation and paradigm positioning of CamoInC">
+    <img src="assets/figures/motivation.png" width="750" alt="Motivation and paradigm positioning of CamoInC">
   </a>
 </p>
 
@@ -74,7 +74,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/qualitative.png">
-    <img src="assets/figures/qualitative.png" width="450" alt="Qualitative comparisons: image, GT, CamoInC, RA-COD, RDVP-MSD, GenSAM, and ProMaC">
+    <img src="assets/figures/qualitative.png" width="600" alt="Qualitative comparisons: image, GT, CamoInC, RA-COD, RDVP-MSD, GenSAM, and ProMaC">
   </a>
 </p>
 
@@ -84,7 +84,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/heatmap.png">
-    <img src="assets/figures/heatmap.png" width="450" alt="Target image, foreground similarity, environment similarity, and foreground-environment contrast">
+    <img src="assets/figures/heatmap.png" width="600" alt="Target image, foreground similarity, environment similarity, and foreground-environment contrast">
   </a>
 </p>
 
