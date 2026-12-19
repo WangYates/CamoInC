@@ -197,9 +197,10 @@ python tools/prepare_reference_pool.py \
   --destination data/reference_clean
 ```
 
-This creates symbolic links and a local `reference_audit.json` inside a **new** destination. Source files are not changed. The helper requires all four test datasets, excludes reference/test stem collisions, and checks that every listed reference is available. Keep the source data in place.
+CamoInC uses the union of the **CAMO and COD10K training sets** as its reference pool. For each target image, **five annotated reference examples** are retrieved under the default configuration. Test images and test annotations must not be included in the reference pool.
 
-The supplied list identifies the 3,634-reference pool used for the validated CAMO/COD10K runs. It is a specific training subset, not a claim to include every official training image. Filenames alone do not verify identical image contents. Test images and test masks must never serve as references. For a different reference pool, omit `--reference-list` and report the changed setup; matching results are not guaranteed. For a single-dataset installation, prepare and audit a disjoint reference pool separately.
+The preparation script creates symbolic links in a new destination and saves a local `reference_audit.json` without modifying the source files. Keep the source data in place. The current helper requires all four benchmark test datasets to check for reference/test filename-stem collisions; this is not an exhaustive content-duplication check.
+
 
 ## Evaluation
 
