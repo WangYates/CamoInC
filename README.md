@@ -80,7 +80,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center"><em>Selected comparisons from the paper. Left to right: image, GT, CamoInC (Ours), RA-COD, RDVP-MSD, GenSAM, and ProMaC.</em></p>
 
-## Foreground-Environment Visualization
+## Visualization of Foreground-Environment Contrast Reasoning
 
 <p align="center">
   <a href="assets/figures/heatmap.png">
