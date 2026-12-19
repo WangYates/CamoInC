@@ -1,0 +1,1 @@
+"""CamoInC inference package."""

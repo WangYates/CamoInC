@@ -1,0 +1,18 @@
+CamoInC
+
+This implementation builds on the INSID3-derived codebase.
+INSID3: Training-Free In-Context Segmentation with DINOv3
+Claudia Cuttano, Gabriele Trivigno, Christoph Reich, Daniel Cremers,
+Carlo Masone, Stefan Roth.
+https://github.com/visinf/INSID3
+The original Apache License 2.0 is retained in LICENSE.
+
+PySODMetrics
+Copyright (c) 2020 lartpang
+https://github.com/lartpang/PySODMetrics
+The five Python files in py_sod_metrics/ match the upstream Git blobs at
+commit 2ebc1175884a21eab74442ddf5803a7eee13b6f9 without modification.
+Their MIT license is included in py_sod_metrics/LICENSE.
+
+DINOv3 code, pretrained weights and benchmark datasets are obtained separately
+and remain subject to their respective terms.
