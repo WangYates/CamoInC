@@ -61,7 +61,6 @@ CamoInC/
 |-- tests/
 |-- assets/figures/
 |-- requirements.txt
-|-- requirements-tested.txt
 |-- LICENSE
 `-- NOTICE
 ```
@@ -75,14 +74,21 @@ conda create -n camoinc python=3.10 -y
 conda activate camoinc
 ```
 
-Install a matching CUDA-enabled PyTorch and torchvision pair using the [PyTorch installation instructions](https://pytorch.org/get-started/locally/), then:
+Install **PyTorch 2.7.1 and torchvision 0.22.1** using the CUDA wheel appropriate for your GPU driver. See the [official version-specific installation commands](https://pytorch.org/get-started/previous-versions/#v271). For example, for a driver compatible with CUDA 12.6:
+
+```bash
+python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+```
+
+Then install the remaining dependencies from the single version-pinned requirements file:
 
 ```bash
 python -m pip install -r requirements.txt
+python -m pip check
 python -c "import torch; print(torch.__version__); print('CUDA:', torch.cuda.is_available())"
 ```
 
-The tested environment uses Python 3.10.20, PyTorch 2.7.1 and torchvision 0.22.1. Other tested dependency versions are recorded in `requirements-tested.txt`. Select the appropriate PyTorch CUDA wheel for your GPU driver; the version list does not configure the wheel index. No training is required.
+The tested environment uses Python 3.10.20. All direct runtime dependency versions are recorded in `requirements.txt`; this is not a complete lockfile of transitive dependencies. The requirements file does not select a CUDA wheel index. The bundled `py_sod_metrics/` provides evaluation metrics and should not be replaced with another package version. DINOv3 is prepared separately below. No training is required.
 
 ## 2. Model Preparation
 

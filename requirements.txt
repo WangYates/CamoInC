@@ -1,8 +1,20 @@
-# Install a matching torch/torchvision pair for your CUDA environment first.
-numpy
-Pillow
-einops
-scikit-learn>=1.2
-scipy
-tqdm
-# The local py_sod_metrics snapshot is retained for metric compatibility.
+# Direct runtime dependencies, pinned to the validated Python 3.10 environment.
+# Install the torch/torchvision CUDA wheels for your driver first; see README.md.
+# This is not a complete lockfile of transitive dependencies.
+
+# Deep learning
+torch==2.7.1
+torchvision==0.22.1
+einops==0.8.2
+
+# Numerical computing and clustering
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+
+# Image processing and progress reporting
+Pillow==12.1.1
+tqdm==4.67.3
+
+# py_sod_metrics is vendored in this repository; do not install a replacement.
+# DINOv3 is loaded from a separate local checkout; see README.md.
