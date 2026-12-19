@@ -64,7 +64,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/overall_framework.png">
-    <img src="assets/figures/overall_framework.png" width="760" alt="CamoInC framework: reference retrieval, frozen DINOv3, and foreground-environment reasoning">
+    <img src="assets/figures/overall_framework.png" width="780" alt="CamoInC framework: reference retrieval, frozen DINOv3, and foreground-environment reasoning">
   </a>
 </p>
 
