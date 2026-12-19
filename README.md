@@ -1,4 +1,8 @@
-<h1 align="center">🎉 Accepted at AAAI 2027!</h1>
+<h1 align="center">CamoInC Accepted to AAAI 2027! 🎉</h1>
+
+<p align="center">
+  <strong>Visual Examples Reveal What to Match and What to Suppress.</strong>
+</p>
 
 <p align="center">
   <strong>CamoInC: Reference-Conditioned Training-Free Visual In-Context<br>
