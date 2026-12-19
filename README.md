@@ -6,32 +6,30 @@ Official implementation of our AAAI 2027 paper.
 
 ## Introduction
 
-CamoInC is a DINOv3-only training-free framework for camouflaged object detection (COD) that treats annotated camouflaged examples as inference-time visual demonstrations.
+We formulate **training-free visual in-context camouflaged object detection (COD)**: segmenting a target image using a few annotated camouflaged examples as inference-time visual demonstrations, without task-specific training or test-time optimization. **CamoInC** instantiates this setting with frozen DINOv3 as the sole foundation model.
 
-Our key insight is that camouflaged examples reveal not only **what to match**, but also **what to suppress**.
+Our key insight is that camouflaged examples reveal not only **what to match**, but also **what to suppress**. Reference masks provide foreground appearance and confusing environmental context for foreground-environment contrast reasoning. This setting is **training-free, not annotation-free**: reference annotations are used only at inference time, never to train or fine-tune the model.
 
 ### Highlights
 
-- Training-free visual in-context camouflaged object detection.
-- Frozen DINOv3 as the sole foundation model.
-- Position-debiased dense correspondence.
-- Foreground-environment contrast reasoning.
-- No auxiliary foundation models or task-specific parameter updates.
+- **Training-free visual in-context COD.** Annotated camouflaged examples serve as inference-time camouflage context rather than training samples or foreground-only semantic prompts.
+- **Reference-conditioned foreground-environment contrast.** Prototypes are constructed dynamically from annotated demonstrations to encode both what should be matched and what should be suppressed.
+- **From reliable seeds to coherent masks.** Bidirectional candidate localization establishes seed regions, followed by feature-consistent, environment-suppressed cluster aggregation to recover coherent objects while suppressing background distractors.
+- **DINOv3-only inference.** A single frozen foundation model, without task-specific parameter updates, learned decoders, auxiliary foundation-model cascades, or pre-built prototype repositories.
+
+## Motivation: Training-Free Visual In-Context COD
+
+Can annotated camouflaged examples reveal both **what to match** and **what to suppress**, without task-specific training or auxiliary foundation-model cascades?
+
+We formulate **training-free visual in-context camouflaged object detection**, where annotated reference examples serve as inference-time visual demonstrations rather than training samples. Beyond foreground-only matching, these demonstrations provide both foreground appearance and confusing environmental context. CamoInC uses this context for foreground-environment contrast reasoning with frozen DINOv3 as the sole foundation model.
+
+[![Motivation and paradigm positioning of CamoInC](assets/figures/motivation.png)](assets/figures/motivation.png)
 
 ## Framework
 
 [![CamoInC framework](assets/figures/overall_framework.png)](assets/figures/overall_framework.png)
 
-CamoInC retrieves annotated references and uses frozen DINOv3 features to construct foreground and environment prototypes for target segmentation. Click any figure for full-resolution details.
-
-<details>
-<summary>Motivation: from target-centric to context-driven COD</summary>
-
-[![Motivation for CamoInC](assets/figures/motivation.png)](assets/figures/motivation.png)
-
-Annotated references demonstrate both what to match and what to suppress.
-
-</details>
+CamoInC retrieves relevant yet diverse annotated references, establishes position-debiased dense correspondences with frozen DINOv3 features, and dynamically constructs foreground and environment prototypes. Bidirectional matching localizes candidate regions, which are expanded into coherent masks through feature-consistent, environment-suppressed cluster aggregation. Click any figure for full-resolution details.
 
 ## Qualitative Results
 
