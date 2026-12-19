@@ -197,9 +197,7 @@ python tools/prepare_reference_pool.py \
   --destination data/reference_clean
 ```
 
-CamoInC uses the union of the **CAMO and COD10K training sets** as its reference pool. For each target image, **five annotated reference examples** are retrieved under the default configuration. Test images and test annotations must not be included in the reference pool.
-
-The preparation script creates symbolic links in a new destination and saves a local `reference_audit.json` without modifying the source files. Keep the source data in place. The current helper requires all four benchmark test datasets to check for reference/test filename-stem collisions; this is not an exhaustive content-duplication check.
+The reference images originate from the CAMO and COD10K training sets. The reported validation runs for this release used a fixed pool of 3,634 annotated images, specified by `configs/reference_stems.txt`.
 
 
 ## Evaluation
