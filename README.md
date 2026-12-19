@@ -64,7 +64,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/overall_framework.png">
-    <img src="assets/figures/overall_framework.png" width="800" alt="CamoInC framework: reference retrieval, frozen DINOv3, and foreground-environment reasoning">
+    <img src="assets/figures/overall_framework.png" width="760" alt="CamoInC framework: reference retrieval, frozen DINOv3, and foreground-environment reasoning">
   </a>
 </p>
 
@@ -74,7 +74,7 @@ Beyond foreground-only matching, visual demonstrations provide both foreground a
 
 <p align="center">
   <a href="assets/figures/qualitative.png">
-    <img src="assets/figures/qualitative.png" width="800" alt="Qualitative comparisons: image, GT, CamoInC, RA-COD, RDVP-MSD, GenSAM, and ProMaC">
+    <img src="assets/figures/qualitative.png" width="760" alt="Qualitative comparisons: image, GT, CamoInC, RA-COD, RDVP-MSD, GenSAM, and ProMaC">
   </a>
 </p>
 
