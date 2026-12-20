@@ -177,8 +177,8 @@ def parse_args() -> argparse.Namespace:
                         help="Existing output directory to resume. If set, no timestamped directory is created.")
     parser.add_argument("--skip-existing", action="store_true",
                         help="Skip inference for masks that already exist in the output directory.")
-    parser.add_argument("--exp-name", default="insid3-camo")
-    parser.add_argument("--experiment-note", default="baseline_insid3",
+    parser.add_argument("--exp-name", default="camoinc")
+    parser.add_argument("--experiment-note", default="camoinc",
                         help="Short note written to results_log files.")
     parser.add_argument("--results-log", default="results_log",
                         help="Log path prefix. Writes <prefix>.csv and <prefix>.md.")
@@ -949,7 +949,7 @@ def aggregate_cycle_votes(
     return score >= math.ceil(k / 2), score
 
 
-class INSID3(nn.Module):
+class CamoInC(nn.Module):
     def __init__(
         self,
         encoder: nn.Module,
@@ -1675,10 +1675,10 @@ def load_dinov3_encoder(args: argparse.Namespace) -> nn.Module:
         ) from exc
 
 
-def build_model(args: argparse.Namespace) -> INSID3:
+def build_model(args: argparse.Namespace) -> CamoInC:
     encoder = load_dinov3_encoder(args)
     model = (
-        INSID3(
+        CamoInC(
         encoder=encoder,
         image_size=args.image_size,
         svd_components=args.svd_comps,
@@ -1861,7 +1861,7 @@ def global_feature_cache_path(args: argparse.Namespace, image_path: Path) -> Pat
 
 @torch.no_grad()
 def compute_dino_global_features(
-    model: INSID3,
+    model: CamoInC,
     pairs: list[tuple[Path, Path]],
     args: argparse.Namespace,
 ) -> np.ndarray:
@@ -1900,7 +1900,7 @@ def compute_dino_global_features(
     return np.stack(features, axis=0)
 
 
-def evaluate(args: argparse.Namespace, model: INSID3, log_file: Path) -> float:
+def evaluate(args: argparse.Namespace, model: CamoInC, log_file: Path) -> float:
     dataset = CamoDataset(
         data_root=args.data_root,
         shots=args.shots,
@@ -2068,7 +2068,7 @@ def main(args: argparse.Namespace) -> float:
     model.eval()
 
     print(f"Parameters: {sum(p.numel() for p in model.parameters()):,}")
-    print("Start clean INSID3 CAMO inference")
+    print("Start CamoInC inference")
     start_time = time.time()
     miou = evaluate(args, model, log_file)
     print(f"Total inference time: {time.time() - start_time:.1f}s")
