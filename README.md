@@ -1,4 +1,11 @@
-<h1 align="center">CamoInC Accepted to AAAI 2027! 🎉🎉🎉</h1>
+<h1 align="center">CamoInC | AAAI 2027 Oral 🏆</h1>
+
+<p align="center">
+  <img alt="AAAI 2027" src="https://img.shields.io/badge/AAAI-2027-00529B">
+  <img alt="Oral presentation" src="https://img.shields.io/badge/Presentation-Oral-DAA520">
+  <img alt="Python 3.10" src="https://img.shields.io/badge/Python-3.10-3776AB">
+  <a href="LICENSE"><img alt="Apache License 2.0" src="https://img.shields.io/badge/License-Apache_2.0-green"></a>
+</p>
 
 <h3 align="center">
   Visual Examples Reveal What to Match and What to Suppress.
